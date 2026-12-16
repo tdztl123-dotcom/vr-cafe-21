@@ -1,0 +1,1 @@
+Final light intensity .15; reflection .5; ACES preview.

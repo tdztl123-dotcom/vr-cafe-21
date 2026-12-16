@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: ec01bbc62495421eb73623f5da44999a
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors:
+    rigImportWarnings:
+  meshes:
+    globalScale: 1
+  userData:
+  assetBundleName:
+  assetBundleVariant:

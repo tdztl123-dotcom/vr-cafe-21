@@ -1,0 +1,84 @@
+# ---- Unity ----
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Aa]ssets/AssetStoreTools*
+/[Aa]ssets/Plugins/PlasticSCM*
+/[Aa]ssets/StreamingAssets/aa*
+ExportedObj/
+sysinfo.txt
+crashlytics-build.properties
+*.unitypackage
+*.apk
+*.aab
+*.app
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+*.private
+*.private.meta
+
+# ---- IDE / generated project files ----
+.vs/
+.vscode/
+.idea/
+.gradle/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+UpgradeLog*.htm
+
+# ---- Other tools (Unity Version Control, AI tools) ----
+/.plastic/
+/ignore.conf
+/.codex/
+
+# ---- OS ----
+.DS_Store*
+Thumbs.db
+Desktop.ini
+
+# ---- Large source file not used by the game scenes (1.6 GB) ----
+/Assets/GianChinh.blend
+/Assets/GianChinh.blend.meta
+*.blend1
+
+# ---- Unity Asset Store packages (license does not allow redistributing them) ----
+# NPC Casual Set, and copies of its character models in team folders
+/Assets/npc_casual_set_00/
+/Assets/npc_casual_set_00.meta
+npc_csl_*.fbx
+npc_csl_*.fbx.meta
+# Unity "Create with VR" Course Library: import it again from the Asset Store.
+# Only the team's own materials inside it are kept.
+/Assets/_Course Library/*
+!/Assets/_Course Library/Materials/
+!/Assets/_Course Library/Materials.meta
+/Assets/_Course Library/Materials/*
+!/Assets/_Course Library/Materials/bật.mat
+!/Assets/_Course Library/Materials/bật.mat.meta
+!/Assets/_Course Library/Materials/New Material.mat
+!/Assets/_Course Library/Materials/New Material.mat.meta
+!/Assets/_Course Library/Materials/rem.mat
+!/Assets/_Course Library/Materials/rem.mat.meta
+!/Assets/_Course Library/Materials/rèm remote.mat
+!/Assets/_Course Library/Materials/rèm remote.mat.meta

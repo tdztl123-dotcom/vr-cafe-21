@@ -1,0 +1,1 @@
+Alpha .10; water IOR 1.333 F0 .0204; ripple .018; absorption .30. Original shader retained in separate graph.

@@ -1,0 +1,588 @@
+{
+  "source": "GianChinh.fbx",
+  "changes": [
+    {
+      "original": "Stone wall",
+      "replacement": "GC_stone"
+    },
+    {
+      "original": "Hydrangea_texture.001",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.026",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.051",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.076",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.101",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.007",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.032",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.057",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.082",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.107",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.120",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Beige linen fabric",
+      "replacement": "GC_linen"
+    },
+    {
+      "original": "Hydrangea_texture.013",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.038",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.063",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.088",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.113",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "DaisyCenter",
+      "replacement": "GC_gold"
+    },
+    {
+      "original": "Hydrangea_texture.019",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.044",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.069",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.094",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.119",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Stone Wall",
+      "replacement": "GC_stone"
+    },
+    {
+      "original": "Hydrangea_texture",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.025",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.050",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.075",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.100",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "WoodPost",
+      "replacement": "GC_wood"
+    },
+    {
+      "original": "Hydrangea_texture.006",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.031",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.056",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.081",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.106",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "ArmWood",
+      "replacement": "GC_wood"
+    },
+    {
+      "original": "Hydrangea_texture.012",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.037",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.062",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.087",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.112",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Curb",
+      "replacement": "GC_stone"
+    },
+    {
+      "original": "Hydrangea_texture.018",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.043",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.068",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.093",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.118",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Ground 5",
+      "replacement": "GC_ground"
+    },
+    {
+      "original": "Soil",
+      "replacement": "GC_soil"
+    },
+    {
+      "original": "Hydrangea_texture.024",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.049",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.074",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.099",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Wood Floor Walnut",
+      "replacement": "GC_walnut"
+    },
+    {
+      "original": "Hydrangea_texture.005",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.030",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.055",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.080",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.105",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.011",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.036",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.061",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.086",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.111",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Bulb",
+      "replacement": "GC_glow"
+    },
+    {
+      "original": "Hydrangea_texture.017",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.042",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.067",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.092",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.117",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Planter",
+      "replacement": "GC_planter"
+    },
+    {
+      "original": "GateSign",
+      "replacement": "GC_walnut"
+    },
+    {
+      "original": "Hydrangea_texture.023",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.048",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.073",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.098",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Wood",
+      "replacement": "GC_wood"
+    },
+    {
+      "original": "Hydrangea_texture.004",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.029",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.054",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.079",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.104",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.010",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.035",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "GateDecorGold.006",
+      "replacement": "GC_gold"
+    },
+    {
+      "original": "Hydrangea_texture.060",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.085",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.110",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Brown Polished Oak Wood",
+      "replacement": "GC_wood"
+    },
+    {
+      "original": "Hydrangea_texture.016",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.041",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.066",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.091",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.116",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "GateGlow",
+      "replacement": "GC_glow"
+    },
+    {
+      "original": "Paver",
+      "replacement": "GC_ground"
+    },
+    {
+      "original": "Hydrangea_texture.022",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.047",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.072",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.097",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "UmbrellaPole",
+      "replacement": "GC_wood"
+    },
+    {
+      "original": "Hydrangea_texture.003",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.028",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.053",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.078",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.103",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.045",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.009",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.034",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.059",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.084",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.109",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "BlackMetal",
+      "replacement": "GC_blackmetal"
+    },
+    {
+      "original": "Hydrangea_texture.015",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.040",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.065",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.090",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.115",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.095",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "GateDecorRed",
+      "replacement": "GC_red"
+    },
+    {
+      "original": "Leaf",
+      "replacement": "GC_leaf"
+    },
+    {
+      "original": "Hydrangea_texture.021",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.046",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.071",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.096",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "TableTop",
+      "replacement": "GC_table"
+    },
+    {
+      "original": "Hydrangea_texture.002",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.027",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.052",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.070",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.077",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.102",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.008",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.033",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.058",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.083",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.108",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "BlackFabric",
+      "replacement": "GC_blackfabric"
+    },
+    {
+      "original": "Hydrangea_texture.014",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.039",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.064",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.089",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.114",
+      "replacement": "GC_blue"
+    },
+    {
+      "original": "Hydrangea_texture.020",
+      "replacement": "GC_blue"
+    }
+  ],
+  "new_shrubs": 30,
+  "planter_beds": 10,
+  "notes": "All used source materials replaced. Missing hydrangea plant meshes replaced. Ground, architecture, furniture and transforms preserved. Review lighting not exported."
+}
